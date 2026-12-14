@@ -1,0 +1,25 @@
+{
+  "format_version": "1.8.0",
+  "sound_definitions": {
+    "hells_godzilla.roar": {
+      "category": "hostile",
+      "sounds": [
+        { "name": "sounds/mob/hells_godzilla/roar", "volume": 1.0, "pitch": 0.45 }
+      ]
+    },
+    "hells_godzilla.screamer": {
+      "category": "hostile",
+      "sounds": [
+        { "name": "sounds/mob/hells_godzilla/scream", "volume": 1.0, "pitch": 0.55 },
+        { "name": "sounds/mob/hells_godzilla/scream2", "volume": 1.0, "pitch": 0.6 }
+      ]
+    },
+    "hells_godzilla.whisper": {
+      "category": "ambient",
+      "sounds": [
+        { "name": "sounds/mob/hells_godzilla/whisper1", "volume": 0.8, "pitch": 0.5 },
+        { "name": "sounds/mob/hells_godzilla/whisper2", "volume": 0.8, "pitch": 0.55 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+OggS placeholder audio file. Replace with a real ambient whisper (.ogg, mono recommended).

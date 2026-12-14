@@ -1,0 +1,21 @@
+{
+  "format_version": "1.8.0",
+  "entity_sounds": {
+    "entities": {
+      "hellgods:hells_godzilla": {
+        "volume": 1.0,
+        "pitch": [0.45, 0.55],
+        "events": {
+          "ambient": "hells_godzilla.roar",
+          "hurt": "hells_godzilla.roar",
+          "death": "hells_godzilla.screamer",
+          "step": {
+            "sound": "dig.grass",
+            "volume": 0.8,
+            "pitch": 0.5
+          }
+        }
+      }
+    }
+  }
+}

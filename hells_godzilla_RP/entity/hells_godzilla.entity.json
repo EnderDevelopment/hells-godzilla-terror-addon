@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "hellgods:hells_godzilla",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/hells_godzilla.png"
+      },
+      "geometry": {
+        "default": "geometry.hells_godzilla"
+      },
+      "animations": {
+        "look_at_target": "animation.humanoid.look_at_player.default",
+        "idle": "animation.hells_godzilla.idle",
+        "walk": "animation.hells_godzilla.walk",
+        "attack": "animation.hells_godzilla.attack"
+      },
+      "scripts": {
+        "animate": ["idle", "walk", { "attack": "q.is_delayed_attacking || q.is_attacking" }]
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#2b0d0d",
+        "overlay_color": "#8b0000"
+      }
+    }
+  }
+}
